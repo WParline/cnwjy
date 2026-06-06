@@ -17,7 +17,7 @@
     "astro": "^5.7.10",
     "jszip": "^3.10.1",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0",
+    "react-dom": "^19.2.7",
     "tailwindcss": "^3.4.17"
   },
   "devDependencies": {
